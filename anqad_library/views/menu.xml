@@ -1,0 +1,28 @@
+<odoo>
+
+    <menuitem id="library_root" name="Library"/>
+
+    <record id="action_books" model="ir.actions.act_window">
+        <field name="name">Books</field>
+        <field name="res_model">library.book</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <record id="action_members" model="ir.actions.act_window">
+        <field name="name">Members</field>
+        <field name="res_model">library.member</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <record id="action_borrows" model="ir.actions.act_window">
+        <field name="name">Borrows</field>
+        <field name="res_model">library.borrow</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <!-- MENUS -->
+    <menuitem id="menu_books" name="Books" parent="library_root" action="action_books"/>
+    <menuitem id="menu_members" name="Members" parent="library_root" action="action_members"/>
+    <menuitem id="menu_borrows" name="Borrows" parent="library_root" action="action_borrows"/>
+
+</odoo>

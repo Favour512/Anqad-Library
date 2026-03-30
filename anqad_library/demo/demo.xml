@@ -1,0 +1,21 @@
+<odoo>
+    <record id="book1" model="library.book">
+        <field name="title">Python Basics</field>
+    </record>
+
+    <record id="book2" model="library.book">
+        <field name="title">Odoo Guide</field>
+    </record>
+
+    <record id="book3" model="library.book">
+        <field name="title">AI Intro</field>
+    </record>
+
+    <record id="member1" model="library.member">
+        <field name="name">Alice</field>
+    </record>
+
+    <record id="member2" model="library.member">
+        <field name="name">Bob</field>
+    </record>
+</odoo>
